@@ -4,6 +4,10 @@
 
 **[Get the full version on itch.io](https://asaptolya.itch.io/octaslash)** · [Download the free demo](https://asaptolya.itch.io/octaslash#demo)
 
+[![Octaslash cover: 8-direction pixel-art VFX generator](media/octaslash-cover.png)](https://asaptolya.itch.io/octaslash)
+
+### In motion
+
 [![Octaslash animation preview](https://img.itch.zone/aW1hZ2UvNTY5NDg1MC8zNDQyMjkyMC5naWY=/original/VUOoRK.gif)](https://asaptolya.itch.io/octaslash)
 
 ## Try the demo
